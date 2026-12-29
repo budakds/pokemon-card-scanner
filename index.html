@@ -7,7 +7,7 @@
 <main class="w"><div id="note" role="status"></div>
 <section id="v-home"><h1>My collection</h1>
  <div class="worth"><p>Your collection is worth</p><div id="total">RM 0.00</div><p id="paid" class="mute"></p></div><div class="trio" id="trio"></div>
- <div id="empty" hidden class="box" style="text-align:center;padding:28px 18px"><h2>No cards yet</h2><p class="mute" style="margin:8px 0 16px">Point your camera at a card. The app recognises it, and you tap Add card to save it.</p><button class="go" data-go="scan">Start scanning</button></div>
+ <div id="empty" hidden class="box" style="text-align:center;padding:28px 18px"><h2>No cards yet</h2><p class="mute" style="margin:8px 0 16px">Snap a photo, and the app finds the card for you.</p><button class="go" data-go="scan">Start scanning</button></div>
  <div id="dash" hidden><svg class="ch" id="chart" role="img" aria-label="Collection value over time"></svg><div class="legend" id="leg"></div><div class="rng" id="rng"></div><div class="box"><h2>Top cards</h2><div id="tops" style="margin-top:8px"></div></div></div></section>
 <section id="v-cards" hidden>
  <div class="srch"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg><input id="q" type="search" placeholder="Search name, set or number" aria-label="Search cards"></div>
@@ -16,10 +16,11 @@
  <select class="pill" id="flang" aria-label="Language"><option value="">All languages</option><option value="en">English</option><option value="ja">Japanese</option></select>
  <button class="pill" id="dup" aria-pressed="false">Duplicates</button></div>
  <p class="mute" id="kn" style="margin-bottom:16px"></p><div id="list"></div></section>
-<section id="v-scan" hidden><div class="cam" id="cam"><video id="vid" playsinline muted autoplay></video><canvas id="ov"></canvas><div class="guide" id="guide" hidden></div>
+<section id="v-scan" hidden><div class="cam" id="cam"><video id="vid" playsinline muted autoplay></video><canvas id="ov"></canvas><img id="shot" alt="Your photo" hidden><div class="guide" id="guide" hidden></div>
   <div class="tl"><button id="light" hidden>Light</button><button id="flip" hidden>Switch camera</button><button id="off" hidden>Stop</button></div>
-  <div class="mid" id="mid"><h2>Live card scanner</h2><p class="mute" id="camsg">Cards are recognised automatically. Tap Add card to save one.</p><button class="go" id="on">Start camera</button><button id="gal">Use saved photos</button></div>
+  <div class="mid" id="mid"><h2>Live card scanner</h2><p class="mute" id="camsg">Snap a card, then put your phone down. The app searches from your photo.</p><button class="go" id="on">Start camera</button><button id="gal">Use saved photos</button></div>
   <button class="go" id="keep" hidden>Set aside for later</button><p class="say" id="say" role="status" hidden></p><div id="now" hidden></div></div>
+ <div class="ctl" id="ctl" hidden><button id="gal2">Saved photos</button><button id="snap" aria-label="Take photo"><i></i><span id="snapt">Snap</span></button><button id="auto" aria-pressed="false">Auto scan off</button></div>
  <input id="file" type="file" accept="image/*" multiple hidden><p class="mute" id="sess" style="text-align:center;margin-top:12px"></p><div id="feed"></div></section>
 <section id="v-review" hidden><h1>Not recognised</h1><p class="mute" style="margin:6px 0 4px">These were not added, because the match was not certain.</p><div id="tray"></div><h1 style="margin-top:32px">History</h1><div id="hist" style="margin-top:8px"></div></section>
 <section id="v-settings" hidden><h1>Settings</h1>

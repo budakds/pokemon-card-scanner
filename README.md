@@ -4,10 +4,10 @@ Live camera scanner and collection tracker for Pokemon TCG cards. It runs entire
 
 ## How recognition works
 
-1. `scanner.js` reads the rear camera with `getUserMedia` and sends frames to `worker.js`.
+1. Tapping Snap takes three quick frames from the live rear camera (`scanner.js`). The search runs afterwards in `worker.js`, so the phone does not have to be held still. Auto scan, which reads the live view without a tap, can be switched on.
 2. OpenCV finds the card outline, and the card is cropped and straightened.
 3. The picture is matched against an index of official card images (`data/index.bin`).
-4. The closest printings are compared in detail with their official images, which separates reprints and languages.
+4. The photo is lined up exactly with the closest official image, then the closest printings are compared in detail with their official images, which separates reprints and languages.
 5. A small neural network (`data/number.onnx`) reads the printed collector number. It decides when pictures alone cannot.
 6. A clear match is shown with its price, and it is saved when you tap Add card. Anything else goes to "Not recognised" for review.
 
