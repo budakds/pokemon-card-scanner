@@ -28,3 +28,7 @@ The "Update card index" workflow runs weekly and adds new cards. By hand: `npm i
 Pokemon and all card images belong to their owners. This is a personal, non-commercial project.
 
 OpenCV.js (`vendor/`) is Apache-2.0 licensed.
+
+## Android app
+
+`android/` holds a small Android app that opens the site full screen. It gets site updates by itself, so a new APK is needed only when the files in `android/` change. Build it with `android/build.sh`.
